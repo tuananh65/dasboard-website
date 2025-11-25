@@ -1,0 +1,49 @@
+body {
+    background: #fafafa;
+}
+
+textarea {
+    resize: none;
+}
+
+table {
+    font-size: 14px;
+}
+.list-item {
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            border-bottom: 1px solid #eee;
+        }
+        .list-item > div:nth-child(2) {
+            flex-grow: 1;
+            margin-left: 10px;
+        }
+        .list-item .actions {
+            margin-left: 10px;
+            display: flex;
+            gap: 5px;
+        }
+        .list-item .icon {
+            font-size: 1.5rem;
+        }
+        .meta {
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+        .quote {
+            font-style: italic;
+            margin-top: 4px;
+            font-size: 0.95rem;
+        }
+        /* Style cho Carousel */
+        .carousel-container {
+            overflow: hidden;
+            height: 150px; /* Chiều cao cố định */
+        }
+        .testimonial {
+            flex-shrink: 0;
+            width: 100%;
+            padding: 15px;
+            box-sizing: border-box;
+        }
