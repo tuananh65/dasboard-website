@@ -1,0 +1,12 @@
+{
+  "services": [
+    {"icon":"⚙️","title":"Development","desc":"Frontend & backend web development."},
+    {"icon":"🎨","title":"Design","desc":"UI/UX design and branding."},
+    {"icon":"🚀","title":"Deployment","desc":"Deploy to hosting providers."}
+  ],
+  "testimonials": [
+    {"quote":"Great service!","name":"Mark Otto","role":"CEO"},
+    {"quote":"Excellent support.","name":"Jacob Thornton","role":"CTO"}
+  ],
+  "__version": 1
+}
